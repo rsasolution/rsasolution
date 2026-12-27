@@ -47,3 +47,4 @@ Delivering senior-led engineering for global B2B teams across the **US, UK, Aust
 
 - **Web:** [https://rsasolution.com](https://rsasolution.com)
 - **Email:** `contact@rsasolution.com`
+- **Linkedin** [https://www.linkedin.com/company/rsasolution](https://www.linkedin.com/company/rsasolution)
