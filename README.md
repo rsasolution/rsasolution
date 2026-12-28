@@ -1,7 +1,7 @@
 <div align="center">
 
-<h1>RSA Solution</h1>
-<p><strong>Enterprise Consulting · Cloud Automation · Dynamics 365 · AI Engineering</strong></p>
+<h1>RSAsolution</h1>
+<p><strong>Enterprise Consulting · QA · Full Stack Dev · DevOps · DevSecOps · Cloud Automation · Dynamics 365 · AI Engineering</strong></p>
 
 <p>
   <a href="https://rsasolution.com">Website</a> •
