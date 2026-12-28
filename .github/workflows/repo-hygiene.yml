@@ -1,0 +1,24 @@
+name: Repository Hygiene Check
+
+on:
+  pull_request:
+    branches: [main, develop]
+  workflow_dispatch:
+
+jobs:
+  structure-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify required docs exist
+        run: |
+          test -f README.md
+          test -f departments/01-azure-cloud-devsecops/README.md
+          test -f departments/02-dynamics-365-crm/README.md
+          test -f departments/03-power-platform-alm/README.md
+          test -f departments/04-full-stack-engineering/README.md
+          test -f departments/05-qa-automation-testing/README.md
+          test -f departments/06-ai-agents-integration/README.md
+          test -f docs/ENGAGEMENT-MODEL.md
+          test -f docs/SECURITY-AND-GOVERNANCE.md
+          echo "All department and governance files verified."
